@@ -1,0 +1,50 @@
+<html>
+    <head>
+        <title>Habit tracker</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <h1>Habit tracker</h1>
+            <p>Build consistency. Track progress.</p>
+        </header>
+        <div id="overlay" class="hidden"></div>
+        <div id="add-habit-btn-container"><button id="add-habit-btn" type="button">+ Add Habit</button></div>
+        <main>
+        </main>
+        <aside id="side-bar">
+            <div class="aside-header"><span><img src="assets/dashboard.png" alt="summary icon"></span><h2>Summary</h2></div>
+            <div>
+                <p>Total Habits <span id="total-habits">0</span></p>
+                <p>On Track <span id="on-track">0</span></p>
+            </div>
+            <div>
+                <h3>Weekly Summary</h3>
+                <span>this week friday to thursday</span>
+                <p>Habits Completed <span id="completed-habits">0</span></p>
+                <p>Total Expected <span id="expected-habits">0</span></p>
+                <p>Completion Rate <span id="completion-rate">0%</span></p>
+                <div class="progress-bar-container"><div class="progress-bar"></div></div>
+            </div>
+        </aside>
+        <div id="add-habit-modal" class="hidden">
+           <h2>Add New Habit</h2>
+           <div id="habit-name-container"><label for="habit-name">Habit Name:</label>
+           <input type="text" id="habit-name"></div>
+           <div id="frequency-type-container"><p>Frequency Type:</p>
+           <label><input type="radio" id="daily" name="frequency" value="Daily">Daily</label>
+           <label><input type="radio" id="x-times-per-week" name="frequency" value="X times per week">X times per week</label></div>
+           <div id="times-per-week-container" class="hidden">
+               <label for="times-per-week">Times Per Week:</label>
+               <input type="number" id="times-per-week">
+           </div>
+           <div class="starting-date-container"><label for="start-date">Start Date:</label>
+           <input type="date" id="start-date"></div>
+           <div id="form-btn-container"><button id="cancel-btn" type="button">Cancel</button><button id="add-confirm-btn" type="button">Add</button></div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
