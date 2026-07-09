@@ -111,7 +111,7 @@ main>div>div>h3{
 }
 main>div{
   height:290px;
-  width:min(450px,100%);
+  width:min(450px,90%);
   box-shadow:0px 0px 20px rgba(1, 0, 72,0.15); 
   border-radius:10px;
   display:flex;
@@ -151,9 +151,10 @@ main>div>div:has(span.calender-icon){
 }
 #add-habit-btn-container{
   height:auto;
-  width:100%;
+  width:auto;
   grid-area:addBtn;
-  margin:40px;
+  margin:40px 0;
+  padding-left:40px;
 }
 #form-btn-container>button{
   box-shadow:-2px 2px 5px rgba(1, 0, 72,0.1);
@@ -195,8 +196,8 @@ aside>div>p,#form-btn-container{
   left: 50%;
   transform: translate(-50%, -50%);
   z-index:10;
-  width:600px;
-  padding:60px 70px;
+  width:min(500px,94%);
+  padding:50px 60px;
   display:flex;
   flex-direction:column;
 }
@@ -268,9 +269,15 @@ input{
   aside{
     display:none;
   }
+  #add-habit-btn-container{
+    padding-left:0;
+  }
+  header{
+    padding-left:0;
+  }
   body{
     display:grid;
-    grid-template-columns:1fr;
+    grid-template-columns:100%;
     grid-template-areas:"header" 
                       "addBtn"
                       "main";
@@ -292,14 +299,6 @@ input{
 
 
 }
-@media (max-width:1200px){
-
-  main>div{
-    width:400px;
-  }
-
-}
-
 
 @media (max-width:1100px){
 
@@ -310,28 +309,69 @@ input{
 
 
 @media (max-width:1000px){
-
-  main>div{
-    width:450px;
-  }
   main{
+    padding:0;
     justify-content:center;
   }
-
-
 }
 
-@media (max-width:600px){
+
+@media (max-width:530px){
+
+  h1{
+  font-size:40px;
+  }
+  h2{
+  font-size:25px;
+  }
+  h3{
+  padding-top:15px;
+  padding-bottom:5px;
+  }
+  p{
+    font-size:14px;
+  }
+  #add-habit-btn{
+  height:33px;
+  width:150px;
+  font-size:15px;
+  margin:-20px;
+  }
   #add-habit-modal{
-    width:100%;
-    padding-left:20px;
-    padding-right:20px;
-    margin-left:10px;
-    margin-right:10px;
+  padding:30px 20px;
+}
+  #add-habit-modal>h2{
+  margin-bottom:10px;
+}
+  #add-habit-modal>input{
+  height:10px;
+}
+  label{
+    font-size:14px;
+  }
+  #frequency-type-container{
+  display:inline !important;
+
   }
 
+  #frequency-type-container>label:last-of-type{
+  margin-left:40px;
 
+  }
+  #frequency-type-container>label>input{
+    margin-right:5px;
+
+  }
+  input:not(#frequency-type-container>label>input){
+    height:28px;
+  }
+  
+  
 }
+
+
+
+
 
 
 
